@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: elegant-sagar-761c262a2c-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: elegant-sagar-761c262a2c
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
